@@ -1,0 +1,14 @@
+Downloads/
+Documents/
+Screenshots/
+*.zip
+*.exe
+*.msi
+*.tar.xz
+*.pdf
+*.jpg
+*.jpeg
+*.png
+*.ppk
+*.pem
+*.csv
